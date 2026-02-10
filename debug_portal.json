@@ -1,0 +1,1855 @@
+{
+  "results": [
+    {
+      "id": "09efd568-89c7-46da-ba56-c8fd3259c1a0",
+      "bundle_id": null,
+      "tg_id": "RestlessJar-12434",
+      "collection_id": "9537661e-290b-49f3-adaf-d96e8f590288",
+      "external_collection_number": 12434,
+      "name": "Restless Jar",
+      "photo_url": "https://nft.fragment.com/gift/restlessjar-12434.medium.jpg",
+      "price": "5.96",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Chocolate",
+          "rarity_per_mille": 3.3
+        },
+        {
+          "type": "symbol",
+          "value": "Venetian Mask",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Old Gold",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:04.989622Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/restlessjar-12434.lottie.json",
+      "emoji_id": "1708832225673347082",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-02T09:01:39.944786Z",
+      "floor_price": "4.79",
+      "unlocks_at": "2025-09-09T10:08:24Z",
+      "is_owned": false
+    },
+    {
+      "id": "8209f190-c3b6-4a97-ab28-9aee7ea16424",
+      "bundle_id": null,
+      "tg_id": "XmasStocking-195525",
+      "collection_id": "acebace7-be16-4a4b-9b02-c274bed4c856",
+      "external_collection_number": 195525,
+      "name": "Xmas Stocking",
+      "photo_url": "https://nft.fragment.com/gift/xmasstocking-195525.medium.jpg",
+      "price": "4.98",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Shine On!",
+          "rarity_per_mille": 1
+        },
+        {
+          "type": "symbol",
+          "value": "Flipper",
+          "rarity_per_mille": 0.4
+        },
+        {
+          "type": "backdrop",
+          "value": "Rosewood",
+          "rarity_per_mille": 1
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:04.989406Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/xmasstocking-195525.lottie.json",
+      "emoji_id": "1169245253664768031",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-20T16:45:04.72627Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2026-01-19T00:26:02Z",
+      "is_owned": false
+    },
+    {
+      "id": "ebe271f9-b989-4edf-9b39-962a35a10e56",
+      "bundle_id": null,
+      "tg_id": "3952399",
+      "collection_id": "46c95fc3-b4a5-492c-9bb9-974c4c27d858",
+      "external_collection_number": 1361,
+      "name": "Input Key",
+      "photo_url": "https://nft.fragment.com/gift/inputkey-1361.medium.jpg",
+      "price": "43.97",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Hashtag",
+          "rarity_per_mille": 2.5
+        },
+        {
+          "type": "symbol",
+          "value": "Moon Cross",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Black",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:04.9892Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/inputkey-1361.lottie.json",
+      "emoji_id": "5292022513289690651",
+      "has_animation": true,
+      "import_source": "bot",
+      "imported_at": "2025-09-22T21:10:08.428984Z",
+      "floor_price": "4.15",
+      "unlocks_at": "2025-09-22T09:54:12Z",
+      "is_owned": false
+    },
+    {
+      "id": "97de5549-979d-4848-84c1-d60f152b392f",
+      "bundle_id": null,
+      "tg_id": "LightSword-84722",
+      "collection_id": "0ebbc5d6-f59f-49f5-9a48-7a1fc1625093",
+      "external_collection_number": 84722,
+      "name": "Light Sword",
+      "photo_url": "https://nft.fragment.com/gift/lightsword-84722.medium.jpg",
+      "price": "7.98",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Hoth Aurora",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Palette",
+          "rarity_per_mille": 0.4
+        },
+        {
+          "type": "backdrop",
+          "value": "Aquamarine",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:04.989094Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/lightsword-84722.lottie.json",
+      "emoji_id": "5447510147700125545",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-27T18:53:23.269643Z",
+      "floor_price": "5.69",
+      "unlocks_at": "2026-01-25T22:38:38Z",
+      "is_owned": false
+    },
+    {
+      "id": "82e2034b-2fe1-4517-981f-671aa2829024",
+      "bundle_id": null,
+      "tg_id": "FreshSocks-112784",
+      "collection_id": "5dcccebc-1977-47db-8e3e-6f92bb83c15d",
+      "external_collection_number": 112784,
+      "name": "Fresh Socks",
+      "photo_url": "https://nft.fragment.com/gift/freshsocks-112784.medium.jpg",
+      "price": "5.98",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Moon Prism",
+          "rarity_per_mille": 1.5
+        },
+        {
+          "type": "symbol",
+          "value": "Bamboo",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Moonstone",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:04.988972Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/freshsocks-112784.lottie.json",
+      "emoji_id": "1860749763008266268",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-19T05:49:03.915825Z",
+      "floor_price": "3.89",
+      "unlocks_at": "2025-10-02T17:01:06Z",
+      "is_owned": false
+    },
+    {
+      "id": "c2e09a42-8e05-4cd1-a52f-8feceae6ffd9",
+      "bundle_id": null,
+      "tg_id": "HappyBrownie-146151",
+      "collection_id": "27ff8a55-f9b7-435d-af08-1063fdf1e026",
+      "external_collection_number": 146151,
+      "name": "Happy Brownie",
+      "photo_url": "https://nft.fragment.com/gift/happybrownie-146151.medium.jpg",
+      "price": "7.04",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Smelly Yeti",
+          "rarity_per_mille": 2.5
+        },
+        {
+          "type": "symbol",
+          "value": "Ladybug",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Burnt Sienna",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:04.887787Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/happybrownie-146151.lottie.json",
+      "emoji_id": "328260442013040673",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-11-11T07:43:00.034948Z",
+      "floor_price": "4.09",
+      "unlocks_at": "2025-11-03T05:45:46Z",
+      "is_owned": false
+    },
+    {
+      "id": "9b3d0a7c-e4bf-49da-b19d-68a4753ab392",
+      "bundle_id": null,
+      "tg_id": "SpringBasket-162581",
+      "collection_id": "dd0f6245-034c-4d58-9815-a8e939d1def9",
+      "external_collection_number": 162581,
+      "name": "Spring Basket",
+      "photo_url": "https://nft.fragment.com/gift/springbasket-162581.medium.jpg",
+      "price": "15.02",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Crystal Dragon",
+          "rarity_per_mille": 2
+        },
+        {
+          "type": "symbol",
+          "value": "French Fries",
+          "rarity_per_mille": 0.7
+        },
+        {
+          "type": "backdrop",
+          "value": "Midnight Blue",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:04.515249Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/springbasket-162581.lottie.json",
+      "emoji_id": "3473118208624427027",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-20T08:09:13.647037Z",
+      "floor_price": "5.49",
+      "unlocks_at": "2026-01-18T11:45:58Z",
+      "is_owned": false
+    },
+    {
+      "id": "6308702f-23ee-49b1-abdc-9f10e527c082",
+      "bundle_id": null,
+      "tg_id": "MoonPendant-27319",
+      "collection_id": "899324a6-c867-4d22-8883-44164f0fb155",
+      "external_collection_number": 27319,
+      "name": "Moon Pendant",
+      "photo_url": "https://nft.fragment.com/gift/moonpendant-27319.medium.jpg",
+      "price": "9.8",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Glass Rainbow",
+          "rarity_per_mille": 2.5
+        },
+        {
+          "type": "symbol",
+          "value": "Scorpion",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Grape",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:04.476802Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/moonpendant-27319.lottie.json",
+      "emoji_id": "5199699725950942990",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-25T20:39:17.133999Z",
+      "floor_price": "5.33",
+      "unlocks_at": "2025-09-02T06:28:55Z",
+      "is_owned": false
+    },
+    {
+      "id": "d18e50ba-ec89-46f4-81c6-c1ab01641ae0",
+      "bundle_id": null,
+      "tg_id": "InputKey-70260",
+      "collection_id": "46c95fc3-b4a5-492c-9bb9-974c4c27d858",
+      "external_collection_number": 70260,
+      "name": "Input Key",
+      "photo_url": "https://nft.fragment.com/gift/inputkey-70260.medium.jpg",
+      "price": "7.95",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Utya",
+          "rarity_per_mille": 2
+        },
+        {
+          "type": "symbol",
+          "value": "Telescope",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Fandango",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:04.445605Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/inputkey-70260.lottie.json",
+      "emoji_id": "7173162320003121",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-10-20T16:38:01.188099Z",
+      "floor_price": "4.15",
+      "unlocks_at": "2025-09-23T19:25:59Z",
+      "is_owned": false
+    },
+    {
+      "id": "ec1a6396-de7a-4163-991f-9ddee4bdf602",
+      "bundle_id": null,
+      "tg_id": "IceCream-65578",
+      "collection_id": "a4434643-6add-47e1-a68b-8c15b1807b75",
+      "external_collection_number": 65578,
+      "name": "Ice Cream",
+      "photo_url": "https://nft.fragment.com/gift/icecream-65578.medium.jpg",
+      "price": "6.08",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Brain Freeze",
+          "rarity_per_mille": 1.5
+        },
+        {
+          "type": "symbol",
+          "value": "Horned Helm",
+          "rarity_per_mille": 0.4
+        },
+        {
+          "type": "backdrop",
+          "value": "Camo Green",
+          "rarity_per_mille": 1
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:04.267675Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/icecream-65578.lottie.json",
+      "emoji_id": "2562980648230846502",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-11-06T11:51:20.812331Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2025-11-01T09:36:55Z",
+      "is_owned": false
+    },
+    {
+      "id": "883cac7f-360f-4975-85e8-20a49fccafe9",
+      "bundle_id": null,
+      "tg_id": "IceCream-87252",
+      "collection_id": "a4434643-6add-47e1-a68b-8c15b1807b75",
+      "external_collection_number": 87252,
+      "name": "Ice Cream",
+      "photo_url": "https://nft.fragment.com/gift/icecream-87252.medium.jpg",
+      "price": "4.89",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Brain Freeze",
+          "rarity_per_mille": 1.5
+        },
+        {
+          "type": "symbol",
+          "value": "Ring",
+          "rarity_per_mille": 0.7
+        },
+        {
+          "type": "backdrop",
+          "value": "Gunship Green",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:04.264504Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/icecream-87252.lottie.json",
+      "emoji_id": "2562980648230846502",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-08T10:00:38.257953Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2025-11-01T09:51:03Z",
+      "is_owned": false
+    },
+    {
+      "id": "0ef37092-e6cf-440a-b1e4-33dd85a7770c",
+      "bundle_id": null,
+      "tg_id": "FreshSocks-17084",
+      "collection_id": "5dcccebc-1977-47db-8e3e-6f92bb83c15d",
+      "external_collection_number": 17084,
+      "name": "Fresh Socks",
+      "photo_url": "https://nft.fragment.com/gift/freshsocks-17084.medium.jpg",
+      "price": "5.99",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Drumsticks",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Red Deer",
+          "rarity_per_mille": 0.4
+        },
+        {
+          "type": "backdrop",
+          "value": "Mustard",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:04.226637Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/freshsocks-17084.lottie.json",
+      "emoji_id": "1860749763008266268",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-12-11T04:14:18.26875Z",
+      "floor_price": "3.89",
+      "unlocks_at": "2025-09-27T12:12:12Z",
+      "is_owned": false
+    },
+    {
+      "id": "d14df6ab-77dd-458f-894b-4b67d12fe456",
+      "bundle_id": null,
+      "tg_id": "LightSword-29623",
+      "collection_id": "0ebbc5d6-f59f-49f5-9a48-7a1fc1625093",
+      "external_collection_number": 29623,
+      "name": "Light Sword",
+      "photo_url": "https://nft.fragment.com/gift/lightsword-29623.medium.jpg",
+      "price": "13.6",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Hoth Aurora",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Carrot",
+          "rarity_per_mille": 0.3
+        },
+        {
+          "type": "backdrop",
+          "value": "Sky Blue",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.823404Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/lightsword-29623.lottie.json",
+      "emoji_id": "2562980648230846500",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-22T13:45:30.581609Z",
+      "floor_price": "5.69",
+      "unlocks_at": "2025-06-10T09:57:52Z",
+      "is_owned": false
+    },
+    {
+      "id": "c79fe8ec-44ce-4178-91d7-1cc5cf5a668b",
+      "bundle_id": null,
+      "tg_id": "SpringBasket-85214",
+      "collection_id": "dd0f6245-034c-4d58-9815-a8e939d1def9",
+      "external_collection_number": 85214,
+      "name": "Spring Basket",
+      "photo_url": "https://nft.fragment.com/gift/springbasket-85214.medium.jpg",
+      "price": "9",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Choco Bunny",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Bubble Tea",
+          "rarity_per_mille": 0.7
+        },
+        {
+          "type": "backdrop",
+          "value": "Pure Gold",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.773615Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/springbasket-85214.lottie.json",
+      "emoji_id": "3473118208624427027",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-11-01T18:53:00.892018Z",
+      "floor_price": "5.49",
+      "unlocks_at": "2025-11-01T17:06:30Z",
+      "is_owned": false
+    },
+    {
+      "id": "5f2be159-ab8a-4a6a-8d99-fac24246e76f",
+      "bundle_id": null,
+      "tg_id": "IceCream-76129",
+      "collection_id": "a4434643-6add-47e1-a68b-8c15b1807b75",
+      "external_collection_number": 76129,
+      "name": "Ice Cream",
+      "photo_url": "https://nft.fragment.com/gift/icecream-76129.medium.jpg",
+      "price": "10.08",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Granite",
+          "rarity_per_mille": 1.5
+        },
+        {
+          "type": "symbol",
+          "value": "Peace Dove",
+          "rarity_per_mille": 0.7
+        },
+        {
+          "type": "backdrop",
+          "value": "Amber",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.44336Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/icecream-76129.lottie.json",
+      "emoji_id": "2562980648230846502",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-01T11:32:51.935028Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2025-11-01T09:46:29Z",
+      "is_owned": false
+    },
+    {
+      "id": "66fd1c60-e696-4153-9f2f-faaf66471121",
+      "bundle_id": null,
+      "tg_id": "MoonPendant-49075",
+      "collection_id": "899324a6-c867-4d22-8883-44164f0fb155",
+      "external_collection_number": 49075,
+      "name": "Moon Pendant",
+      "photo_url": "https://nft.fragment.com/gift/moonpendant-49075.medium.jpg",
+      "price": "38",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Amethyst",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Flamingo",
+          "rarity_per_mille": 0.8
+        },
+        {
+          "type": "backdrop",
+          "value": "Black",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.438267Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/moonpendant-49075.lottie.json",
+      "emoji_id": "5465454576897389164",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-02-05T19:15:34.670466Z",
+      "floor_price": "5.33",
+      "unlocks_at": "2025-09-02T08:35:54Z",
+      "is_owned": false
+    },
+    {
+      "id": "a17dfeb5-c979-4710-a0af-99431bebc6b0",
+      "bundle_id": null,
+      "tg_id": "InputKey-113489",
+      "collection_id": "46c95fc3-b4a5-492c-9bb9-974c4c27d858",
+      "external_collection_number": 113489,
+      "name": "Input Key",
+      "photo_url": "https://nft.fragment.com/gift/inputkey-113489.medium.jpg",
+      "price": "10.01",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Swimming Pool",
+          "rarity_per_mille": 2.5
+        },
+        {
+          "type": "symbol",
+          "value": "Rabbit Mask",
+          "rarity_per_mille": 0.4
+        },
+        {
+          "type": "backdrop",
+          "value": "Gunmetal",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.41706Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/inputkey-113489.lottie.json",
+      "emoji_id": "7173162320003121",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-11-06T02:14:24.851969Z",
+      "floor_price": "4.15",
+      "unlocks_at": "2025-11-03T18:46:31Z",
+      "is_owned": false
+    },
+    {
+      "id": "2370fead-0dc5-4748-b5a8-2e9b78020b51",
+      "bundle_id": null,
+      "tg_id": "InstantRamen-334414",
+      "collection_id": "6417abaa-3deb-4f4d-b200-356c23401487",
+      "external_collection_number": 334414,
+      "name": "Instant Ramen",
+      "photo_url": "https://nft.fragment.com/gift/instantramen-334414.medium.jpg",
+      "price": "4.86",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Khinkali",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Evil Dragon",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Turquoise",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.378697Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/instantramen-334414.lottie.json",
+      "emoji_id": "669159254791290921",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-12T19:50:42.70781Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2025-12-05T13:13:38Z",
+      "is_owned": false
+    },
+    {
+      "id": "1db0eb12-db3d-445f-8fb3-48af23dbf5bf",
+      "bundle_id": null,
+      "tg_id": "LunarSnake-148163",
+      "collection_id": "a4b271b4-efa3-4854-b53f-9ae6f3ecac59",
+      "external_collection_number": 148163,
+      "name": "Lunar Snake",
+      "photo_url": "https://nft.fragment.com/gift/lunarsnake-148163.medium.jpg",
+      "price": "10.09",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Wood Snake",
+          "rarity_per_mille": 1
+        },
+        {
+          "type": "symbol",
+          "value": "Illuminati",
+          "rarity_per_mille": 0.4
+        },
+        {
+          "type": "backdrop",
+          "value": "Hunter Green",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.237992Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/lunarsnake-148163.lottie.json",
+      "emoji_id": "5208932385218913607",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-12-05T19:25:37.736754Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2025-12-03T04:30:25Z",
+      "is_owned": false
+    },
+    {
+      "id": "81b6de79-0573-4511-87a2-83f81a9ff699",
+      "bundle_id": null,
+      "tg_id": "FreshSocks-78873",
+      "collection_id": "5dcccebc-1977-47db-8e3e-6f92bb83c15d",
+      "external_collection_number": 78873,
+      "name": "Fresh Socks",
+      "photo_url": "https://nft.fragment.com/gift/freshsocks-78873.medium.jpg",
+      "price": "12.08",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Sporty",
+          "rarity_per_mille": 2.5
+        },
+        {
+          "type": "symbol",
+          "value": "Gamepad",
+          "rarity_per_mille": 0.2
+        },
+        {
+          "type": "backdrop",
+          "value": "Ivory White",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.237747Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/freshsocks-78873.lottie.json",
+      "emoji_id": "1860749763008266268",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-21T20:12:51.071896Z",
+      "floor_price": "3.89",
+      "unlocks_at": "2025-09-27T18:04:12Z",
+      "is_owned": false
+    },
+    {
+      "id": "ab68a46a-42d6-4004-9200-d91fd645e679",
+      "bundle_id": null,
+      "tg_id": "XmasStocking-47286",
+      "collection_id": "acebace7-be16-4a4b-9b02-c274bed4c856",
+      "external_collection_number": 47286,
+      "name": "Xmas Stocking",
+      "photo_url": "https://nft.fragment.com/gift/xmasstocking-47286.medium.jpg",
+      "price": "12.13",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Pink Ink",
+          "rarity_per_mille": 1.5
+        },
+        {
+          "type": "symbol",
+          "value": "Gift Box",
+          "rarity_per_mille": 1.2
+        },
+        {
+          "type": "backdrop",
+          "value": "Cyberpunk",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.237662Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/xmasstocking-47286.lottie.json",
+      "emoji_id": "1169245253664768031",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-15T07:05:38.365784Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2025-06-08T20:42:29Z",
+      "is_owned": false
+    },
+    {
+      "id": "6fc3273f-fc10-4d26-8151-0f4584fef070",
+      "bundle_id": null,
+      "tg_id": "SnoopDogg-139830",
+      "collection_id": "5b4448f0-4805-4c4c-8246-972b82f709bc",
+      "external_collection_number": 139830,
+      "name": "Snoop Dogg",
+      "photo_url": "https://nft.fragment.com/gift/snoopdogg-139830.medium.jpg",
+      "price": "10.18",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Yap Yap",
+          "rarity_per_mille": 2
+        },
+        {
+          "type": "symbol",
+          "value": "Doberman",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Cyberpunk",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.236039Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/snoopdogg-139830.lottie.json",
+      "emoji_id": "5388819466844926410",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-11-27T19:26:50.28236Z",
+      "floor_price": "4.76",
+      "unlocks_at": "2025-07-31T14:00:15Z",
+      "is_owned": false
+    },
+    {
+      "id": "66454e47-1749-4917-8e96-30f6bf822e15",
+      "bundle_id": null,
+      "tg_id": "SnoopDogg-82497",
+      "collection_id": "5b4448f0-4805-4c4c-8246-972b82f709bc",
+      "external_collection_number": 82497,
+      "name": "Snoop Dogg",
+      "photo_url": "https://nft.fragment.com/gift/snoopdogg-82497.medium.jpg",
+      "price": "20.1",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Club Dawg",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Rocket",
+          "rarity_per_mille": 0.4
+        },
+        {
+          "type": "backdrop",
+          "value": "Cyberpunk",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.235147Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/snoopdogg-82497.lottie.json",
+      "emoji_id": "7173162320003111",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-01T17:58:03.290067Z",
+      "floor_price": "4.76",
+      "unlocks_at": "2025-07-31T12:18:34Z",
+      "is_owned": false
+    },
+    {
+      "id": "8a4b6dfb-e64c-413b-abc0-886b144622a4",
+      "bundle_id": null,
+      "tg_id": "BDayCandle-77477",
+      "collection_id": "12efb9cd-179f-44c6-af65-a63480691c18",
+      "external_collection_number": 77477,
+      "name": "B-Day Candle",
+      "photo_url": "https://nft.fragment.com/gift/bdaycandle-77477.medium.jpg",
+      "price": "15.26",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Be Awesome!",
+          "rarity_per_mille": 1.5
+        },
+        {
+          "type": "symbol",
+          "value": "Spider Web",
+          "rarity_per_mille": 0.4
+        },
+        {
+          "type": "backdrop",
+          "value": "Mystic Pearl",
+          "rarity_per_mille": 2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.232897Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/bdaycandle-77477.lottie.json",
+      "emoji_id": "1391391008142393368",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-22T07:26:25.781383Z",
+      "floor_price": "3.89",
+      "unlocks_at": "2025-05-13T14:02:12Z",
+      "is_owned": false
+    },
+    {
+      "id": "67389afa-9a3c-4e3b-b1cf-bde1fd97f6f8",
+      "bundle_id": null,
+      "tg_id": "BowTie-52134",
+      "collection_id": "216c52eb-447a-4775-921d-a59f9b67082c",
+      "external_collection_number": 52134,
+      "name": "Bow Tie",
+      "photo_url": "https://nft.fragment.com/gift/bowtie-52134.medium.jpg",
+      "price": "20.16",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Cupid\u2019s Bow",
+          "rarity_per_mille": 4
+        },
+        {
+          "type": "symbol",
+          "value": "Chili",
+          "rarity_per_mille": 0.3
+        },
+        {
+          "type": "backdrop",
+          "value": "Cyberpunk",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.231203Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/bowtie-52134.lottie.json",
+      "emoji_id": "773947703670341697",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-11-10T18:24:06.597591Z",
+      "floor_price": "5.75",
+      "unlocks_at": "2025-11-09T18:19:41Z",
+      "is_owned": false
+    },
+    {
+      "id": "a6cdddec-3008-413a-b6b9-eb237e21e8a0",
+      "bundle_id": null,
+      "tg_id": "InstantRamen-328396",
+      "collection_id": "6417abaa-3deb-4f4d-b200-356c23401487",
+      "external_collection_number": 328396,
+      "name": "Instant Ramen",
+      "photo_url": "https://nft.fragment.com/gift/instantramen-328396.medium.jpg",
+      "price": "5.95",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Sacred Grove",
+          "rarity_per_mille": 2.5
+        },
+        {
+          "type": "symbol",
+          "value": "Lotus Flower",
+          "rarity_per_mille": 0.2
+        },
+        {
+          "type": "backdrop",
+          "value": "Gunmetal",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.20369Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/instantramen-328396.lottie.json",
+      "emoji_id": "669159254791290921",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-04T22:24:33.449799Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2025-11-28T13:46:49Z",
+      "is_owned": false
+    },
+    {
+      "id": "b1072c0d-d15c-413a-99d3-3f20bdffe98c",
+      "bundle_id": null,
+      "tg_id": "IceCream-189703",
+      "collection_id": "a4434643-6add-47e1-a68b-8c15b1807b75",
+      "external_collection_number": 189703,
+      "name": "Ice Cream",
+      "photo_url": "https://nft.fragment.com/gift/icecream-189703.medium.jpg",
+      "price": "5.87",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Citrus",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Imperial Lion",
+          "rarity_per_mille": 0.7
+        },
+        {
+          "type": "backdrop",
+          "value": "Pure Gold",
+          "rarity_per_mille": 1
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.199339Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/icecream-189703.lottie.json",
+      "emoji_id": "2562980648230846502",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-11-15T11:50:05.393312Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2025-11-01T12:14:01Z",
+      "is_owned": false
+    },
+    {
+      "id": "35f69b74-8f91-421e-86b0-79633bb62f3f",
+      "bundle_id": null,
+      "tg_id": "BigYear-9583",
+      "collection_id": "8b58d6ea-a8e0-47ef-bdd1-3ade5d5ea0cb",
+      "external_collection_number": 9583,
+      "name": "Big Year",
+      "photo_url": "https://nft.fragment.com/gift/bigyear-9583.medium.jpg",
+      "price": "9.99",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Zombie Film",
+          "rarity_per_mille": 1.2
+        },
+        {
+          "type": "symbol",
+          "value": "Heart",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Silver Blue",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.150238Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/bigyear-9583.lottie.json",
+      "emoji_id": "3191530815439765555",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-10-11T07:21:21.306782Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2025-06-28T15:13:48Z",
+      "is_owned": false
+    },
+    {
+      "id": "4032b044-5d2b-44f3-a8ee-5b2345bf6e66",
+      "bundle_id": null,
+      "tg_id": "957064",
+      "collection_id": "8b58d6ea-a8e0-47ef-bdd1-3ade5d5ea0cb",
+      "external_collection_number": 16291,
+      "name": "Big Year",
+      "photo_url": "https://nft.fragment.com/gift/bigyear-16291.medium.jpg",
+      "price": "9.99",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Fallout",
+          "rarity_per_mille": 2.3
+        },
+        {
+          "type": "symbol",
+          "value": "Hamburger",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Lemongrass",
+          "rarity_per_mille": 1
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.149354Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/bigyear-16291.lottie.json",
+      "emoji_id": "5242373185269168609",
+      "has_animation": true,
+      "import_source": "bot",
+      "imported_at": "2025-09-03T13:09:00.439918Z",
+      "floor_price": "3.88",
+      "unlocks_at": null,
+      "is_owned": false
+    },
+    {
+      "id": "5144a816-6c26-41b8-9c4a-f552e8edc4ff",
+      "bundle_id": null,
+      "tg_id": "1150694",
+      "collection_id": "8b58d6ea-a8e0-47ef-bdd1-3ade5d5ea0cb",
+      "external_collection_number": 39879,
+      "name": "Big Year",
+      "photo_url": "https://nft.fragment.com/gift/bigyear-39879.medium.jpg",
+      "price": "9.99",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Einstein",
+          "rarity_per_mille": 1.8
+        },
+        {
+          "type": "symbol",
+          "value": "Worker Ant",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Marine Blue",
+          "rarity_per_mille": 1
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.148426Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/bigyear-39879.lottie.json",
+      "emoji_id": "5375065774677322123",
+      "has_animation": true,
+      "import_source": "bot",
+      "imported_at": "2025-09-03T13:09:00.430261Z",
+      "floor_price": "3.88",
+      "unlocks_at": null,
+      "is_owned": false
+    },
+    {
+      "id": "0dfe41b4-4561-47ec-bdc7-9aee86013fe3",
+      "bundle_id": null,
+      "tg_id": "StarNotepad-35983",
+      "collection_id": "a76231dd-a8be-4f06-b7a3-e119b65074da",
+      "external_collection_number": 35983,
+      "name": "Star Notepad",
+      "photo_url": "https://nft.fragment.com/gift/starnotepad-35983.medium.jpg",
+      "price": "5.98",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Watermelon",
+          "rarity_per_mille": 1.3
+        },
+        {
+          "type": "symbol",
+          "value": "Sun Mountain",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Mint Green",
+          "rarity_per_mille": 2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.147244Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/starnotepad-35983.lottie.json",
+      "emoji_id": "750766425144033303",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-18T10:53:19.471805Z",
+      "floor_price": "4.58",
+      "unlocks_at": "2025-04-21T09:17:40Z",
+      "is_owned": false
+    },
+    {
+      "id": "f2c72d9c-6eda-4804-965d-88468c068ea5",
+      "bundle_id": null,
+      "tg_id": "IonicDryer-9500",
+      "collection_id": "13046126-f10f-46c8-9648-97edee365c27",
+      "external_collection_number": 9500,
+      "name": "Ionic Dryer",
+      "photo_url": "https://nft.fragment.com/gift/ionicdryer-9500.medium.jpg",
+      "price": "30.97",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Cooling Kiss",
+          "rarity_per_mille": 2
+        },
+        {
+          "type": "symbol",
+          "value": "Pierced Heart",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Marine Blue",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:03.146132Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/ionicdryer-9500.lottie.json",
+      "emoji_id": "5201862641416439911",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-02-02T18:41:47.23894Z",
+      "floor_price": "17.9",
+      "unlocks_at": "2025-09-02T20:06:00Z",
+      "is_owned": false
+    },
+    {
+      "id": "31b65a6a-1579-4418-babd-d5a1163fe4b1",
+      "bundle_id": null,
+      "tg_id": "BDayCandle-29220",
+      "collection_id": "12efb9cd-179f-44c6-af65-a63480691c18",
+      "external_collection_number": 29220,
+      "name": "B-Day Candle",
+      "photo_url": "https://nft.fragment.com/gift/bdaycandle-29220.medium.jpg",
+      "price": "7.2",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Anniversary",
+          "rarity_per_mille": 0.8
+        },
+        {
+          "type": "symbol",
+          "value": "Axe",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Purple",
+          "rarity_per_mille": 2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:02.973626Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/bdaycandle-29220.lottie.json",
+      "emoji_id": "1391391008142393368",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-12-19T08:22:05.625668Z",
+      "floor_price": "3.89",
+      "unlocks_at": "2025-10-23T15:33:47Z",
+      "is_owned": false
+    },
+    {
+      "id": "25e433c0-2029-421d-8573-6050487fde36",
+      "bundle_id": null,
+      "tg_id": "MoneyPot-46923",
+      "collection_id": "99f08b67-8723-4506-99e2-b16a5c58ef2a",
+      "external_collection_number": 46923,
+      "name": "Money Pot",
+      "photo_url": "https://nft.fragment.com/gift/moneypot-46923.medium.jpg",
+      "price": "25.01",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Conspiracy",
+          "rarity_per_mille": 1
+        },
+        {
+          "type": "symbol",
+          "value": "Tulip",
+          "rarity_per_mille": 0.4
+        },
+        {
+          "type": "backdrop",
+          "value": "Ivory White",
+          "rarity_per_mille": 1
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:02.713964Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/moneypot-46923.lottie.json",
+      "emoji_id": "1137162165791227939",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-17T07:24:55.378494Z",
+      "floor_price": "4.5",
+      "unlocks_at": "2025-11-27T06:12:49Z",
+      "is_owned": false
+    },
+    {
+      "id": "d68037e0-d59a-45c5-84c2-7ba3db20b28f",
+      "bundle_id": null,
+      "tg_id": "SwagBag-78188",
+      "collection_id": "66850ebe-2531-4e25-813a-3f3294818f7d",
+      "external_collection_number": 78188,
+      "name": "Swag Bag",
+      "photo_url": "https://nft.fragment.com/gift/swagbag-78188.medium.jpg",
+      "price": "9.99",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Blind Bag",
+          "rarity_per_mille": 1
+        },
+        {
+          "type": "symbol",
+          "value": "Music Skull",
+          "rarity_per_mille": 0.7
+        },
+        {
+          "type": "backdrop",
+          "value": "Azure Blue",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:02.469197Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/swagbag-78188.lottie.json",
+      "emoji_id": "5409218895053616111",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-17T19:37:14.933747Z",
+      "floor_price": "4.79",
+      "unlocks_at": "2025-12-12T19:24:55Z",
+      "is_owned": false
+    },
+    {
+      "id": "8dc0d786-ffbd-4a34-8d82-62387a108d24",
+      "bundle_id": null,
+      "tg_id": "IceCream-126410",
+      "collection_id": "a4434643-6add-47e1-a68b-8c15b1807b75",
+      "external_collection_number": 126410,
+      "name": "Ice Cream",
+      "photo_url": "https://nft.fragment.com/gift/icecream-126410.medium.jpg",
+      "price": "5.01",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Strawberry",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Pickaxe",
+          "rarity_per_mille": 0.4
+        },
+        {
+          "type": "backdrop",
+          "value": "Midnight Blue",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:02.236943Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/icecream-126410.lottie.json",
+      "emoji_id": "2562980648230846502",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-12-11T04:16:33.174272Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2025-11-25T14:23:32Z",
+      "is_owned": false
+    },
+    {
+      "id": "609c8901-6b57-4361-ae8e-d656631a11a7",
+      "bundle_id": null,
+      "tg_id": "SpringBasket-109216",
+      "collection_id": "dd0f6245-034c-4d58-9815-a8e939d1def9",
+      "external_collection_number": 109216,
+      "name": "Spring Basket",
+      "photo_url": "https://nft.fragment.com/gift/springbasket-109216.medium.jpg",
+      "price": "7.89",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Baby Dragon",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Puzzle",
+          "rarity_per_mille": 0.7
+        },
+        {
+          "type": "backdrop",
+          "value": "Dark Green",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:02.137381Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/springbasket-109216.lottie.json",
+      "emoji_id": "3473118208624427027",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-23T09:27:23.523865Z",
+      "floor_price": "5.49",
+      "unlocks_at": "2025-11-03T20:49:35Z",
+      "is_owned": false
+    },
+    {
+      "id": "019c3299-63e9-7f07-bdab-247aae2e3b62",
+      "bundle_id": null,
+      "tg_id": "SpringBasket-148871",
+      "collection_id": "dd0f6245-034c-4d58-9815-a8e939d1def9",
+      "external_collection_number": 148871,
+      "name": "Spring Basket",
+      "photo_url": "https://nft.fragment.com/gift/springbasket-148871.medium.jpg",
+      "price": "8.96",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Chihuahua",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Koala",
+          "rarity_per_mille": 0.4
+        },
+        {
+          "type": "backdrop",
+          "value": "Caramel",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:02.01437Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/springbasket-148871.lottie.json",
+      "emoji_id": "3473118208624427027",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-02-06T10:57:19.510519Z",
+      "floor_price": "5.49",
+      "unlocks_at": "2025-12-06T11:27:13Z",
+      "is_owned": false
+    },
+    {
+      "id": "efe79ef2-6af6-4d5e-af7c-81f4d3e3e162",
+      "bundle_id": null,
+      "tg_id": "SnoopCigar-88338",
+      "collection_id": "f0b752de-c997-43dd-859c-f309008b2352",
+      "external_collection_number": 88338,
+      "name": "Snoop Cigar",
+      "photo_url": "https://nft.fragment.com/gift/snoopcigar-88338.medium.jpg",
+      "price": "23.7",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Surprise",
+          "rarity_per_mille": 1.5
+        },
+        {
+          "type": "symbol",
+          "value": "Gift Box",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "French Violet",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:01.996166Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/snoopcigar-88338.lottie.json",
+      "emoji_id": "7173162320003110",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-11-15T09:43:51.633679Z",
+      "floor_price": "10.96",
+      "unlocks_at": "2025-07-31T16:14:00Z",
+      "is_owned": false
+    },
+    {
+      "id": "019c1a15-47a1-70dd-98bb-f4031592cb16",
+      "bundle_id": null,
+      "tg_id": "PrettyPosy-99857",
+      "collection_id": "4b38ccc3-0518-4130-89da-def5abc3a4f4",
+      "external_collection_number": 99857,
+      "name": "Pretty Posy",
+      "photo_url": "https://nft.fragment.com/gift/prettyposy-99857.medium.jpg",
+      "price": "10.99",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Duty Free",
+          "rarity_per_mille": 2
+        },
+        {
+          "type": "symbol",
+          "value": "Mafdet",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Purple",
+          "rarity_per_mille": 1
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:01.946307Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/prettyposy-99857.lottie.json",
+      "emoji_id": "1391391008142393376",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-02-01T16:42:08.30746Z",
+      "floor_price": "4.4",
+      "unlocks_at": "2026-02-01T15:28:18Z",
+      "is_owned": false
+    },
+    {
+      "id": "559f6535-349e-4f76-8f14-43dabb05b0a0",
+      "bundle_id": null,
+      "tg_id": "InstantRamen-121236",
+      "collection_id": "6417abaa-3deb-4f4d-b200-356c23401487",
+      "external_collection_number": 121236,
+      "name": "Instant Ramen",
+      "photo_url": "https://nft.fragment.com/gift/instantramen-121236.medium.jpg",
+      "price": "7.03",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Sacred Grove",
+          "rarity_per_mille": 2.5
+        },
+        {
+          "type": "symbol",
+          "value": "Tribal Shield",
+          "rarity_per_mille": 0.2
+        },
+        {
+          "type": "backdrop",
+          "value": "Camo Green",
+          "rarity_per_mille": 1
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:01.855687Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/instantramen-121236.lottie.json",
+      "emoji_id": "669159254791290921",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-29T09:12:04.678491Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2025-11-01T10:23:05Z",
+      "is_owned": false
+    },
+    {
+      "id": "68c588c2-64c1-423e-ac73-a479416d0697",
+      "bundle_id": null,
+      "tg_id": "LolPop-255347",
+      "collection_id": "98850266-bb6c-43a6-9559-accedf420a02",
+      "external_collection_number": 255347,
+      "name": "Lol Pop",
+      "photo_url": "https://nft.fragment.com/gift/lolpop-255347.medium.jpg",
+      "price": "5.99",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Icy Touch",
+          "rarity_per_mille": 1
+        },
+        {
+          "type": "symbol",
+          "value": "Star Crown",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Aquamarine",
+          "rarity_per_mille": 2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:01.678335Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/lolpop-255347.lottie.json",
+      "emoji_id": "669159254791290919",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-13T08:18:07.647377Z",
+      "floor_price": "3.89",
+      "unlocks_at": "2025-12-04T20:13:40Z",
+      "is_owned": false
+    },
+    {
+      "id": "462f7581-187f-4493-8100-fbaeda5e1bae",
+      "bundle_id": null,
+      "tg_id": "PartySparkler-25097",
+      "collection_id": "53110539-1d3e-4334-9692-a665e0527f69",
+      "external_collection_number": 25097,
+      "name": "Party Sparkler",
+      "photo_url": "https://nft.fragment.com/gift/partysparkler-25097.medium.jpg",
+      "price": "6.99",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Shimmer",
+          "rarity_per_mille": 0.9
+        },
+        {
+          "type": "symbol",
+          "value": "Rudolph",
+          "rarity_per_mille": 1.8
+        },
+        {
+          "type": "backdrop",
+          "value": "Turquoise",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:01.677095Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/partysparkler-25097.lottie.json",
+      "emoji_id": "328260442013040667",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-05T21:30:03.206064Z",
+      "floor_price": "4",
+      "unlocks_at": "2025-02-19T12:45:49Z",
+      "is_owned": false
+    },
+    {
+      "id": "6d1ee8d1-9455-4bc6-aa34-d21f50c174d5",
+      "bundle_id": null,
+      "tg_id": "CloverPin-38727",
+      "collection_id": "80c24f0d-94cb-4169-ae8c-c10620ae04bb",
+      "external_collection_number": 38727,
+      "name": "Clover Pin",
+      "photo_url": "https://nft.fragment.com/gift/cloverpin-38727.medium.jpg",
+      "price": "5.97",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Hot Brand",
+          "rarity_per_mille": 2
+        },
+        {
+          "type": "symbol",
+          "value": "Onigiri",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Orange",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:01.675252Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/cloverpin-38727.lottie.json",
+      "emoji_id": "7173162320003118",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-12-15T11:12:10.823968Z",
+      "floor_price": "3.92",
+      "unlocks_at": "2025-09-27T13:54:31Z",
+      "is_owned": false
+    },
+    {
+      "id": "c6027f06-3631-4d5e-a1d0-261dc606f290",
+      "bundle_id": null,
+      "tg_id": "GingerCookie-135720",
+      "collection_id": "b85209cd-4e16-4d1a-985c-d784619fe2d0",
+      "external_collection_number": 135720,
+      "name": "Ginger Cookie",
+      "photo_url": "https://nft.fragment.com/gift/gingercookie-135720.medium.jpg",
+      "price": "5.96",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Cardamom",
+          "rarity_per_mille": 1.6
+        },
+        {
+          "type": "symbol",
+          "value": "Apple",
+          "rarity_per_mille": 0.4
+        },
+        {
+          "type": "backdrop",
+          "value": "Satin Gold",
+          "rarity_per_mille": 2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:01.673506Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/gingercookie-135720.lottie.json",
+      "emoji_id": "1604927367531200566",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-01T21:38:53.656246Z",
+      "floor_price": "4.3",
+      "unlocks_at": "2025-12-29T10:18:06Z",
+      "is_owned": false
+    },
+    {
+      "id": "f214bde4-e7b0-45db-9f81-9865e0341ba8",
+      "bundle_id": null,
+      "tg_id": "PetSnake-133419",
+      "collection_id": "563ed415-a63b-49e8-870d-745602fb3de3",
+      "external_collection_number": 133419,
+      "name": "Pet Snake",
+      "photo_url": "https://nft.fragment.com/gift/petsnake-133419.medium.jpg",
+      "price": "4.99",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Cold-Blooded",
+          "rarity_per_mille": 5
+        },
+        {
+          "type": "symbol",
+          "value": "Arcane Mirror",
+          "rarity_per_mille": 0.8
+        },
+        {
+          "type": "backdrop",
+          "value": "Turquoise",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:01.672184Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/petsnake-133419.lottie.json",
+      "emoji_id": "1145788388561911827",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-10T01:22:27.712164Z",
+      "floor_price": "3.93",
+      "unlocks_at": "2025-10-11T07:38:57Z",
+      "is_owned": false
+    },
+    {
+      "id": "fc096d58-b982-4964-966d-9f7a94bc648e",
+      "bundle_id": null,
+      "tg_id": "7308421",
+      "collection_id": "98850266-bb6c-43a6-9559-accedf420a02",
+      "external_collection_number": 269028,
+      "name": "Lol Pop",
+      "photo_url": "https://nft.fragment.com/gift/lolpop-269028.medium.jpg",
+      "price": "11",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Rising Star",
+          "rarity_per_mille": 1
+        },
+        {
+          "type": "symbol",
+          "value": "Kite",
+          "rarity_per_mille": 0.3
+        },
+        {
+          "type": "backdrop",
+          "value": "Satin Gold",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:01.378246Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/lolpop-269028.lottie.json",
+      "emoji_id": "5228904829253869947",
+      "has_animation": true,
+      "import_source": "bot",
+      "imported_at": "2025-11-28T08:28:48.229728Z",
+      "floor_price": "3.89",
+      "unlocks_at": "2025-05-27T13:51:14Z",
+      "is_owned": false
+    },
+    {
+      "id": "327a2cb6-659c-4cb5-8ac6-d54c030e36e7",
+      "bundle_id": null,
+      "tg_id": "MoneyPot-5138",
+      "collection_id": "99f08b67-8723-4506-99e2-b16a5c58ef2a",
+      "external_collection_number": 5138,
+      "name": "Money Pot",
+      "photo_url": "https://nft.fragment.com/gift/moneypot-5138.medium.jpg",
+      "price": "10.05",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Dim Sum",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Bicorne",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Gunmetal",
+          "rarity_per_mille": 1.5
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:01.14199Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/moneypot-5138.lottie.json",
+      "emoji_id": "1137162165791227939",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-12T10:24:19.112422Z",
+      "floor_price": "4.5",
+      "unlocks_at": "2025-11-24T09:04:35Z",
+      "is_owned": false
+    },
+    {
+      "id": "ffd2d9db-33bb-4ce0-a7f9-41beb78ba36b",
+      "bundle_id": null,
+      "tg_id": "FreshSocks-96231",
+      "collection_id": "5dcccebc-1977-47db-8e3e-6f92bb83c15d",
+      "external_collection_number": 96231,
+      "name": "Fresh Socks",
+      "photo_url": "https://nft.fragment.com/gift/freshsocks-96231.medium.jpg",
+      "price": "5.89",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Garfield",
+          "rarity_per_mille": 3
+        },
+        {
+          "type": "symbol",
+          "value": "Ladybug",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Orange",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:01.11053Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/freshsocks-96231.lottie.json",
+      "emoji_id": "1860749763008266268",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2026-01-13T14:31:25.074463Z",
+      "floor_price": "3.89",
+      "unlocks_at": "2025-11-10T11:03:43Z",
+      "is_owned": false
+    },
+    {
+      "id": "231a37db-71a9-4f90-bf56-f9071b62ebbf",
+      "bundle_id": null,
+      "tg_id": "InstantRamen-143774",
+      "collection_id": "6417abaa-3deb-4f4d-b200-356c23401487",
+      "external_collection_number": 143774,
+      "name": "Instant Ramen",
+      "photo_url": "https://nft.fragment.com/gift/instantramen-143774.medium.jpg",
+      "price": "6.76",
+      "attributes": [
+        {
+          "type": "model",
+          "value": "Jelly Brain",
+          "rarity_per_mille": 1.5
+        },
+        {
+          "type": "symbol",
+          "value": "Meat Leg",
+          "rarity_per_mille": 0.5
+        },
+        {
+          "type": "backdrop",
+          "value": "Hunter Green",
+          "rarity_per_mille": 1.2
+        }
+      ],
+      "listed_at": "2026-02-06T12:47:01.076509Z",
+      "status": "listed",
+      "animation_url": "https://nft.fragment.com/gift/instantramen-143774.lottie.json",
+      "emoji_id": "669159254791290921",
+      "has_animation": true,
+      "import_source": "user_bot",
+      "imported_at": "2025-11-01T17:25:36.186674Z",
+      "floor_price": "3.88",
+      "unlocks_at": "2025-11-01T11:02:41Z",
+      "is_owned": false
+    }
+  ],
+  "total_count": 0
+}
